@@ -1,0 +1,2 @@
+My first Git and VS Code integration.
+Learning DevOps.
